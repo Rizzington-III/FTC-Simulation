@@ -1,16 +1,20 @@
-# React + Vite
+# FTC-Simulation
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive FIRST Tech Challenge (FTC) robotics simulator featuring a 3D CAD testing environment and a 2D PedroPathing trajectory visualizer.
 
-Currently, two official plugins are available:
+## Description
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+FTC-Simulation is a web-based simulation platform designed to help FIRST Tech Challenge teams prototype, visualize, and test their robot designs and autonomous routines without needing constant access to a physical field. Built with React, Vite, Three.js, and the Rapier physics engine, the simulator offers two primary modes: a **3D Mode** where users can import custom CAD models to test physical interactions and basic physics on the field, and a **2D Mode** equipped with a PedroPathing visualizer to debug and refine autonomous pathing code. Whether you are validating drivetrain clearances or tuning path-following trajectories, FTC-Simulation streamlines the iteration process directly in your browser.
 
-## React Compiler
+At the moment this site is not yet finished due to shipping deadline that had to be met. More changes will be added on in the near future for this project but right now the current working and running site consists of a blank homepage, working 2D PedroPath page, and a placeholder page for the 3D SIM page.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Site Image
 
-## Expanding the Oxlint configuration
+<img width="1876" height="827" alt="delete" src="https://github.com/user-attachments/assets/906cdb81-f4e0-40ba-84a6-88498337c11a" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Installing
+
+1. Clone the repository to your local machine:
+   ```bash
+   git clone [https://github.com/Rizzington-III/FTC-Simulation.git](https://github.com/Rizzington-III/FTC-Simulation.git)
+2. Or if just open this link that will take you to the working site! Link: https://funny-florentine-f524a5.netlify.app/
