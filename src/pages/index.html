@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FTC Biobuzz 3D Simulation</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Import Three.js and GLTFLoader via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+  <!-- Import Rapier Physics (WASM) -->
+  <script src="https://cdn.jsdelivr.net/npm/@dimforge/rapier3d-compat@0.11.2/rapier.js"></script>
+</head>
+<body>
+
+  <!-- HUD Overlays -->
+  <div id="hud-score">🏆 Score: <span id="score-val">0</span></div>
+  <div id="hud-intake">🦾 Intake: <span id="intake-val">READY</span></div>
+  <div id="hud-controls">⌨️ WASD to Drive | SPACE to Grab/Deposit</div>
+
+  <!-- Simulation Viewport Container -->
+  <div id="sim-container"></div>
+
+  <!-- Main Simulation Logic -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
