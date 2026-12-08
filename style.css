@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Alien+Block&family=Bytesized&family=Comfortaa:wght@300..700&family=Monoton&family=Orbitron:wght@400..900&family=Silkscreen:wght@400;700&display=swap');
+
+:root {
+  --midnight-emerald: #0B2912;
+  --emerald-light: #165c36;
+  --gold: #E1A928;
+  --gold-mid: #f3d48a;
+  --gold-light: #eedbb0;
+  --ivory: #FDFBF7; 
+  --charcoal: #1C241E;
+  --white: #ffffff;
+  --ivory-cream: #DAC0A7;
+  --bisque: #FFE4C4;
+  --neon-gold: #ffd900;
+
+  --ftc-red: #ED1C24;
+  --ftc-blue: #000ced;
+  --ftc-orange: #F57E25;
+  --ftc-purple: #662D91;
+  --ftc-green: #00A651;
+}
+
+
+/* ==========================================================================
+   GLOBAL STYLES (Applies to all devices)
+   ========================================================================== */
+
+/* Add to the top of your CSS file */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden; /* Stops horizontal scrolling caused by overflowing elements */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body.leaderboard {
+  margin: 0;
+  font-family: 'Orbitron', 'Comfortaa', sans-serif;
+  p{
+    font-family: 'Comfortaa', sans-serif;
+  }
+  background: var(--page-background);
+  color: var(--gold);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+background-color: var(--page-background); 
+  
+  /* Perfectly balanced line grid coordinates (Mirrored across left and right halves) */
+  background-image: 
+    /* ---- THE TECH HEXAGONS WALLPAPER GRID ---- */
+    /*linear-gradient(30deg, color-mix(in srgb, var(--charcoal) 4%, transparent) 25%, transparent 25%, transparent 75%, color-mix(in srgb, var(--charcoal) 4%, transparent) 75%),
+    linear-gradient(150deg, color-mix(in srgb, var(--charcoal) 4%, transparent) 25%, transparent 25%, transparent 75%, color-mix(in srgb, var(--charcoal) 4%, transparent) 75%),
+    linear-gradient(30deg, color-mix(in srgb, var(--charcoal) 2%, transparent) 25%, transparent 25%, transparent 75%, color-mix(in srgb, var(--charcoal) 2%, transparent) 75%),
+    linear-gradient(150deg, color-mix(in srgb, var(--charcoal) 2%, transparent) 25%, transparent 25%, transparent 75%, color-mix(in srgb, var(--charcoal) 2%, transparent) 75%),*/
+
+    /* ---- BALANCED BACKGROUND LINES ---- */
+    radial-gradient(circle at 15% 25%, transparent 400px, color-mix(in srgb, var(--charcoal) 15%, transparent) 400px, color-mix(in srgb, var(--gold) 15%, transparent) 403px, transparent 403px),
+    radial-gradient(circle at 85% 75%, transparent 350px, color-mix(in srgb, var(--charcoal) 12%, transparent) 350px, color-mix(in srgb, var(--charcoal) 12%, transparent) 404px, transparent 404px),
+    radial-gradient(circle at 85% 25%, transparent 250px, color-mix(in srgb, var(--gold-light) 12%, transparent) 250px, color-mix(in srgb, var(--charcoal) 12%, transparent) 353px, transparent 353px),
+    radial-gradient(circle at 15% 75%, transparent 350px, color-mix(in srgb, var(--charcoal) 14%, transparent) 350px, color-mix(in srgb, var(--charcoal) 14%, transparent) 352px, transparent 352px),
+    radial-gradient(circle at 75% 45%, transparent 200px, color-mix(in srgb, var(--gold) 10%, transparent) 200px, color-mix(in srgb, var(--gold-light) 10%, transparent) 252px, transparent 252px),
+    radial-gradient(circle at 25% 45%, transparent 200px, color-mix(in srgb, var(--charcoal) 10%, transparent) 200px, color-mix(in srgb, var(--charcoal) 10%, transparent) 252px, transparent 252px),
+    radial-gradient(circle at 50% 15%, transparent 450px, color-mix(in srgb, var(--midnight-emerald) 13%, transparent) 450px, color-mix(in srgb, var(--midnight-emerald) 13%, transparent) 453px, transparent 453px),
+    radial-gradient(circle at 50% 85%, transparent 250px, color-mix(in srgb, var(--charcoal) 11%, transparent) 250px, color-mix(in srgb, var(--charcoal) 11%, transparent) 253px, transparent 253px);
+  
+  background-size: 
+    80px 140px, 80px 140px,       
+    40px 70px, 40px 70px,         
+    140% 140%, 140% 140%, 140% 140%, 140% 140%, 140% 140%, 140% 140%, 140% 140%, 140% 140%; 
+  
+  background-attachment: fixed;
+  animation: driftWaves 20s ease-in-out infinite alternate;
+}
+
+
+/* MASTER TIMELINE: Moves lines and shifts the hexagon patterns independently */
+@keyframes driftWaves {
+  0% {
+    background-position: 
+      0px 0px, 40px 70px, 
+      0px 0px, 20px 35px, 
+      0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%, 0% 0%;
+  }
+  50% {
+    background-position: 
+      30px 40px, 70px 110px, 
+      -15px 20px, 5px 55px, 
+      8% 12%, -6% 8%, 5% -7%, -10% 6%, 4% 12%, -8% -10%, 10% -5%, -5% 15%;
+  }
+  100% {
+    background-position: 
+      -20px -50px, 20px 20px, 
+      25px -30px, 45px 5px, 
+      -4% -8%, 10% -4%, -8% 10%, 8% -10%, -6% -4%, 6% 8%, -4% 10%, 8% -6%;
+  }
+}
+
+/* ==========================================================================
+   HOMEPAGE STYLES
+   ========================================================================== */
+
+.homepage {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0px;
+  margin-top: 0px;
+
+  background-color: var(--charcoal);;
+  background-image: 
+    linear-gradient(to right, rgba(255, 215, 0, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 215, 0, 0.12) 1px, transparent 1px);
+  background-size: 40px 40px; /* Controls the size of the grid squares */
+}
+
+.homepage stylishLine {
+  position: absolute;
+  height: 10px;
+  width: 450px;
+  background-color: linear-gradient(to right, var(--ftc-red), var(--ftc-purple), var(--ftc-blue));
+}
+
+.homepage h1 {
+  margin-top: 50px; 
+  margin-left: 50px;
+  font-family: 'Monoton', sans-serif;
+  font-size: 340px;
+  color: var(--neon-gold);
+  filter: drop-shadow(0 0 5px var(--neon-gold));
+}
+
+.homepage h2 {
+  margin-top: -350px;
+  margin-left: 50px;
+  font-family: 'Monoton', sans-serif;
+  font-size: 145px;
+  color: var(--midnight-emerald);
+  filter: drop-shadow(0 0 5px var(--ftc-green));
+  font-style: italic;
+}
+
+/* TOGGLE BAR STYLES */
+
+/*.menuBar {
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  height: 75px;
+  width: 100%;
+  background-color: rgba(243, 212, 138, 0.6);
+  border-radius: 4px;
+  top: 20px;
+}
+
+.menuBar button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 100px;
+  font-family: 'Alata', sans-serif;
+  font-size: 20px;
+  color: var(--charcoal);
+  background-color: var(--gold);
+  margin-left: 20px;
+  margin-right: 80px;
+}*/
+
+/*.navBar {
+  width:100%;
+  background:linear-gradient(135deg,#1e293b,#334155);
+  color:white;
+  padding:15px 30px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  transition:all .3s ease;
+  z-index:1000;
+}
+
+
+
+.navBar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+.navBar.floating {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navBar.expanded {
+  padding: 30px 40px;
+  font-size: 1.2rem;
+}
+
+.navBar.minimized {
+  width: 60px;
+  height: 60px;
+  left: 15px;
+  top: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+  justify-content: center;
+  padding: 0;
+}
+
+.navBar.minimized .menu-content {
+  display: none;
+}
+
+.navBar.minimized .controls {
+  display: flex;
+}
+
+.navBar.at-top {
+  position: relative;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+  left: 0;
+  top: 0;
+}*/
+
+#navbar{
+    width:100%;
+    background:linear-gradient(135deg,#1e293b,#334155);
+    color:white;
+    padding:15px 30px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    transition:all .3s ease;
+    z-index:1000;
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:25px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    transition:.2s;
+}
+
+.menu a:hover{
+    color:#60a5fa;
+}
+
+.controls{
+    display:flex;
+    gap:10px;
+}
+
+.controls button{
+    border:none;
+    background:#475569;
+    color:white;
+    width:40px;
+    height:40px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.2s;
+}
+
+.controls button:hover{
+    background:#64748b;
+}
+
+/* Floating mode */
+.floating{
+    position:fixed;
+    top:15px;
+    left:50%;
+    transform:translateX(-50%);
+    width:90%;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+/* Expanded */
+.expanded{
+    padding:25px 40px !important;
+    font-size:1.15rem;
+}
+
+/* Minimized */
+.minimized{
+    width:70px !important;
+    height:70px;
+    left:20px;
+    top:20px;
+    transform:none;
+    border-radius:16px;
+    padding:0;
+    justify-content:center;
+}
+
+.minimized .logo,
+.minimized .menu,
+.minimized #expandBtn{
+    display:none;
+}
+
+.minimized .controls{
+    width:100%;
+    justify-content:center;
+}
+
+.minimized #minBtn{
+    width:100%;
+    height:100%;
+    border-radius:16px;
+    background:#2563eb;
+    font-size:28px;
+}
+
+/* Page content */
+.hero{
+    height:120vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.section{
+    height:120vh;
+    padding:50px;
+}
